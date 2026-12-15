@@ -219,6 +219,25 @@
       "kind": "launcher",
       "id": "solstice",
       "path": "packages/launchers/solstice"
+    },
+    {
+      "kind": "launcher",
+      "id": "bespokeui",
+      "repo": "dotnetdork/BespokeUI",
+      "tag": "v0.1.0",
+      "downloadUrl": "https://github.com/dotnetdork/BespokeUI/releases/download/v0.1.0/bespokeui-v0.1.0.zip",
+      "sha256": "2fc5599d2b4b6e74af363b6ba555272f63b5ae2fba2f53bfbf7078c770dea52b",
+      "author": "Jay Sausa",
+      "license": "Apache-2.0",
+      "version": "0.1.0",
+      "name": {
+        "en": "BespokeUI"
+      },
+      "description": {
+        "en": "A Home screen with a big clock, the weather, your inputs and apps, background theme packs and optional Nest and Pi-hole widgets. Plain ES5, made for webOS 3."
+      },
+      "previewUrl": "https://raw.githubusercontent.com/dotnetdork/BespokeUI/v0.1.0/docs/preview.png",
+      "size": 4282775
     }
   ]
 }
